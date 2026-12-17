@@ -1,0 +1,109 @@
+
+.businesses-intro {
+  background: #f5f7fa;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 55px;
+}
+
+.business-card {
+  position: relative;
+  padding: 35px 30px;
+  background: #ffffff;
+  border: 1px solid #e5e9ef;
+  border-bottom: 3px solid #d4af37;
+  transition: all 0.3s ease;
+}
+
+.business-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(16, 28, 50, 0.1);
+}
+
+.business-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  background: #101c32;
+  color: #d4af37;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.business-card .section-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.business-card h3 {
+  margin: 12px 0 18px;
+  color: #101c32;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.business-card p {
+  color: #596579;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.business-card ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.business-card li {
+  position: relative;
+  padding: 8px 0 8px 22px;
+  color: #596579;
+  font-size: 13px;
+}
+
+.business-card li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #a88720;
+  font-weight: 800;
+}
+
+.business-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #a88720;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.business-link:hover {
+  color: #101c32;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .business-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .business-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .business-card {
+    padding: 28px 24px;
+  }
+}

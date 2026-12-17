@@ -1,0 +1,64 @@
+<header class="header">
+  <div class="container nav">
+
+    <!-- Logo -->
+    <a class="logo" href="#home" (click)="navigateToSection('home')">
+
+  <img
+    src="/images/dawit-profile.webp"
+    alt="Dawit Abreha Gebere"
+    class="logo-photo"
+  >
+
+  <span class="logo-text">
+    <strong>DAWIT ABREHA</strong>
+    <small>GEBERE</small>
+  </span>
+
+</a>
+
+    <!-- Desktop / Mobile Navigation -->
+    <nav class="nav-menu" [class.active]="menuOpen">
+
+      <a href="#home" [class.active]="activeSection === 'home'" (click)="navigateToSection('home')">
+        Home
+      </a>
+
+      <a href="#about" [class.active]="activeSection === 'about'" (click)="navigateToSection('about')">
+        About
+      </a>
+
+
+
+      <a href="#experience" [class.active]="activeSection === 'experience'" (click)="navigateToSection('experience')">
+        Experience
+      </a>
+
+      <a href="#businesses" [class.active]="activeSection === 'businesses'" (click)="navigateToSection('businesses')">
+        Businesses
+      </a>
+
+      <a href="#global-operations" [class.active]="activeSection === 'global-operations'"
+        (click)="navigateToSection('global-operations')">
+        Global Operations
+      </a>
+
+      <a href="#contact" class="nav-contact" [class.active]="activeSection === 'contact'"
+        (click)="navigateToSection('contact')">
+        Contact
+      </a>
+
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button class="menu-toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen"
+      aria-label="Toggle navigation menu">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+  </div>
+</header>

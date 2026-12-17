@@ -1,0 +1,65 @@
+
+.global-intro {
+  background: #ffffff;
+}
+
+.global-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 55px;
+}
+
+.global-card {
+  padding: 30px 25px;
+  background: #f5f7fa;
+  border: 1px solid #e5e9ef;
+  border-bottom: 3px solid #d4af37;
+  transition: all 0.3s ease;
+}
+
+.global-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(16, 28, 50, 0.1);
+}
+
+.global-number {
+  margin-bottom: 28px;
+  color: #d4af37;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.global-card .section-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.global-card h3 {
+  margin: 12px 0 15px;
+  color: #101c32;
+  font-size: 21px;
+}
+
+.global-card p {
+  color: #596579;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+@media (max-width: 1000px) {
+  .global-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .global-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .global-card {
+    padding: 25px 22px;
+  }
+}
