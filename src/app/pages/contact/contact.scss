@@ -118,6 +118,76 @@
   color: #101c32;
 }
 
+/* Button layout */
+.contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.contact-button,
+.contact-email-button {
+  flex: 1;
+  min-width: 0;
+  height: 54px;
+  min-height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 12px;
+  margin: 0;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  transition: all 0.3s ease;
+}
+
+.contact-button {
+  background: #d4af37;
+  color: #101c32;
+}
+
+.contact-button:hover {
+  background: #ffffff;
+}
+
+.contact-email-button {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+}
+
+.contact-email-button:hover {
+  background: #ffffff;
+  color: #101c32;
+}
+
+/* Tablet */
+@media (max-width: 800px) {
+  .contact-actions {
+    gap: 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .contact-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .contact-button,
+  .contact-email-button {
+    width: 100%;
+    flex: auto;
+    white-space: normal;
+  }
+}
+
 @media (max-width: 800px) {
   .contact-grid {
     grid-template-columns: 1fr;
